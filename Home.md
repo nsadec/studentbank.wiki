@@ -1,6 +1,7 @@
 # Welcome to the student bank!
-As a student, when you try to add a course, you need a little details about that course including “course description”, “reference book”, “slides”, .. Etc.
-And to search about these details, it will take time. “Student Bank” project will make it easy to find these details in short period of time while saving the time and efforts.
-“Student Bank” will work as a reminder for final exams. 
-It will allow student to subscribe to any course he want and the bot will notify him as soon as exam time being.
-The project is based on Telegram Bot, which is a 3rd party application that run inside telegram and you can interact with bot by sending messages. 
+I'm a student at KSU, and this project is associated with the course Open Source Technology,
+We focused on developing Telegram bot for open source using the Ubuntu operating system, PyCharm IDE and SQLite.
+
+Information about the tools, and the way that my bot operates can be found via github wiki.
+If you are interested in contributing to the code please contact me through my email or directly get fork of the code and try to improve it.
+
